@@ -1,0 +1,27 @@
+# Breakdex — Git Ignore
+
+# Database
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Vendor (jQuery fallback)
+public/vendor/
+
+# Logs
+*.log
+/tmp/
+
+# Node (if added later)
+node_modules/
